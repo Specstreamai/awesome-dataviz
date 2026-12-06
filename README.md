@@ -359,6 +359,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python), originall
 - [Taipy](https://github.com/Avaiga/taipy) - Python framework for building data and AI web applications with interactive charts and dashboards.
 - [Vizro](https://github.com/mckinsey/vizro) - Low-code toolkit from McKinsey for building data visualization apps and dashboards, built on Dash.
 - [Voilà](https://github.com/voila-dashboards/voila) - Turns Jupyter notebooks into standalone interactive web applications.
+- [SpecStream](https://specstream.ai): Live web data engine and 3.25M+ ready CSV datasets across 34+ sharded families.
 
 ### Exploratory data analysis and profiling
 - [D-Tale](https://github.com/man-group/dtale) - Web-based visual explorer for pandas DataFrames with charts, summaries and correlations.
